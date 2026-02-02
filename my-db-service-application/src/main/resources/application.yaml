@@ -1,0 +1,48 @@
+
+#--------------------------------------------------------------------------#
+#                          Application config                              #
+#--------------------------------------------------------------------------#
+spring:
+  application:
+    name: my-db-service
+
+#  datasource:
+#    url: jdbc:mysql://localhost:3306/mydb?useSSL=false&serverTimezone=UTC
+#    username: root
+#    password: Srikanth7@
+#    driver-class-name: com.mysql.cj.jdbc.Driver
+#    hikari:
+#      maximum-pool-size: 10
+#      minimum-idle: 5
+#      idle-timeout: 30000
+  datasource:
+    url: jdbc:mysql://sql12.freesqldatabase.com:3306/sql12815856?useSSL=false&allowPublicKeyRetrieval=true
+    username: sql12815856
+    password: pIyMHuHxGY
+    driver-class-name: com.mysql.cj.jdbc.Driver
+    hikari:
+      maximum-pool-size: 3
+
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+    database-platform: org.hibernate.dialect.MySQL8Dialect
+    properties:
+      hibernate:
+        dialect: org.hibernate.dialect.MySQLDialect
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info
+
+
+
+#--------------------------------------------------------------------------#
+server:
+  port: 7481
+
+
+
