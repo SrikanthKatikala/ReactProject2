@@ -1,0 +1,3 @@
+[submodule "my-db-service"]
+	path = my-db-service
+	url = https://github.com/SrikanthKatikala/ReactProject1.git
